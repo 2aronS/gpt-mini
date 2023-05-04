@@ -57,3 +57,4 @@ pub fn gpu_impl(out_id: TensorId, inps: &[Vec<usize>]) -> GpuFunction {
         }],
     }
 }
+// fix cleanup

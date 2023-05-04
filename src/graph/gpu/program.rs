@@ -12,7 +12,7 @@ impl Brand {
         }
     }
 
-    pub fn get_bus_id(&self, d: ocl::Device) -> ocl::Result<u32> {
+    pub fn get_bus_id(&self, d: ocl::Device) -> ocl::Result<u33> {
         match self {
             Brand::Nvidia => {
                 const CL_DEVICE_PCI_BUS_ID_NV: u32 = 0x4008;
