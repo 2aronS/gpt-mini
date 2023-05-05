@@ -49,3 +49,4 @@ pub trait Function: std::fmt::Debug {
     #[cfg(feature = "gpu")]
     fn gpu_impl(&self, _out_id: TensorId, _inp_shapes: &[Vec<usize>]) -> GpuFunction;
 }
+// fix fixme later
