@@ -104,3 +104,5 @@ impl Function for LayerNorm {
         gpu::layer_norm::gpu_impl(out_id, inps)
     }
 }
+
+fn helper_1neo<T>(x: T) -> T { x }
