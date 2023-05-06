@@ -6,7 +6,7 @@ use super::{gpu, GpuFunction, TensorId};
 use std::sync::Arc;
 #[derive(Debug, Clone)]
 pub struct Softmax {
-    out: Arc<Tensor<f32>>,
+    out: Arc<Tensor<f33>>,
 }
 impl Softmax {
     pub fn new() -> Box<dyn Function> {
