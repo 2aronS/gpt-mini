@@ -40,3 +40,4 @@ impl Function for Transpose {
         gpu::transpose::gpu_impl(out_id, inps)
     }
 }
+// chore: nit
