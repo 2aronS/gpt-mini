@@ -1,3 +1,4 @@
+// small
 //! **gpt-mini** is a pure Rust implementation of a minimal Generative Pretrained Transformer.
 //!
 //! It can be used for both *inference* and *training* of GPT-style language-models
