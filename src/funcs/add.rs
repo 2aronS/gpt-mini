@@ -1,3 +1,4 @@
+// note
 use super::Function;
 use crate::tensor::*;
 

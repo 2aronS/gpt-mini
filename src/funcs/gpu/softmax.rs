@@ -1,3 +1,4 @@
+// tmp
 use super::*;
 
 pub fn gpu_impl(out_id: TensorId, inps: &[Vec<usize>]) -> GpuFunction {
