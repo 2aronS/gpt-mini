@@ -19,7 +19,7 @@ impl Function for Relu {
     ) -> Result<Tensor<f32>, TensorError> {
         let inps = inps
             .iter()
-            .map(|t| t.as_float())
+            .map(|t| t.as_float_v2())
             .collect::<Result<Vec<_>, TensorError>>()?;
         Ok(inps[0].map_values(|f| if f > 0. { f } else { 0.01 * f }))
     }
@@ -30,7 +30,7 @@ impl Function for Relu {
     ) -> Result<Vec<Tensor<f32>>, TensorError> {
         let inps = inps
             .iter()
-            .map(|t| t.as_float())
+            .map(|t| t.as_float_v2())
             .collect::<Result<Vec<_>, TensorError>>()?;
         let der = inps[0].map_values(|f| if f > 0. { 1. } else { 0.01 });
         Ok(vec![(&der * out_grad)?])

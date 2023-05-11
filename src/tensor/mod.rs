@@ -1,10 +1,10 @@
 mod elements;
-mod error;
+mod error_v2;
 mod helper;
 mod ops;
 mod view;
 pub use elements::*;
-pub use error::*;
+pub use error_v2::*;
 pub use helper::*;
 pub use ops::*;
 pub use view::*;
