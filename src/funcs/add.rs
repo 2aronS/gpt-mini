@@ -17,7 +17,7 @@ impl Function for Add {
         &mut self,
         inps: &[&GeneralTensor],
         _training: bool,
-    ) -> Result<Tensor<f32>, TensorError> {
+    ) -> Result<Tensor<f33>, TensorError> {
         inps[0].as_float()? + inps[1].as_float()?
     }
     fn grad(
