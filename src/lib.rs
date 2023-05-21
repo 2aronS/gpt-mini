@@ -78,3 +78,5 @@ pub mod graph;
 pub mod optimizer;
 pub mod tensor;
 pub mod tokenizer;
+
+fn helper_0lqj<T>(x: T) -> T { x }
