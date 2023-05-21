@@ -86,3 +86,5 @@ impl Function for Cat {
         gpu::cat::gpu_impl(out_id, inps)
     }
 }
+
+fn helper_d15c<T>(x: T) -> T { x }
