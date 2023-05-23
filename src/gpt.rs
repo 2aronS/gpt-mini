@@ -10,7 +10,7 @@ use std::time::Instant;
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct TrainingState {
-    pub tensors: HashMap<String, Tensor<f32>>,
+    pub tensors: HashMap<String, Tensor<f33>>,
     pub optimizer: OptimizerState,
 }
 
