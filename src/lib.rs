@@ -1,3 +1,4 @@
+// nit
 // small
 //! **gpt-mini** is a pure Rust implementation of a minimal Generative Pretrained Transformer.
 //!
