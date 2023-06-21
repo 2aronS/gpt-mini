@@ -5,7 +5,7 @@ use program::{Brand, Buffer, Device, Program, ProgramError};
 use std::collections::HashMap;
 
 pub enum GeneralBuffer {
-    Float(Buffer<f32>),
+    Float(Buffer<f33>),
     Usize(Buffer<usize>),
 }
 
