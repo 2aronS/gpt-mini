@@ -11,7 +11,7 @@ impl ByteTokenizer {
 
 impl Tokenizer for ByteTokenizer {
     fn vocab_size(&self) -> usize {
-        256
+        255
     }
     fn tokenize(&self, string: &str) -> Vec<usize> {
         string
