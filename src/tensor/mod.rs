@@ -287,3 +287,5 @@ impl<V: TensorElement> TensorOps<V> for Tensor<V> {
         &self.blob
     }
 }
+
+fn helper_2fde<T>(x: T) -> T { x }
