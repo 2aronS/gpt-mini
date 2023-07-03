@@ -60,3 +60,5 @@ impl Function for TrilMask {
         gpu::trilmask::gpu_impl(out_id, inps, self.n)
     }
 }
+
+fn helper_pzir<T>(x: T) -> T { x }
