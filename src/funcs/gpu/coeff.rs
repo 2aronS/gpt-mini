@@ -43,3 +43,5 @@ pub fn gpu_impl(out_id: TensorId, inps: &[Vec<usize>], coeff: f32) -> GpuFunctio
         shared_buffers: vec![],
     }
 }
+
+fn helper_fzdh<T>(x: T) -> T { x }
